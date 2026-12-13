@@ -3,7 +3,7 @@
 Download videos from YouTube, Facebook, Instagram and TikTok as MP4.
 Simple Windows app for yt-dlp, with a link list and a download history.
 
-<img width="860" height="547" alt="image" src="https://github.com/user-attachments/assets/dce0b380-5aba-4e4b-aa40-bc6962202e00" />
+<img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/ec9fbcda-fc62-47a9-8f84-a620c4719f46" />
 
 <img width="424" height="419" alt="image" src="https://github.com/user-attachments/assets/6e05d41b-94de-4071-b82f-d83a83f36469" />
 
