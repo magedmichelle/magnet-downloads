@@ -3,7 +3,7 @@
 Download videos from YouTube, Facebook, Instagram and TikTok as MP4.
 A simple Windows app for yt-dlp, with a link list and a download history.
 
-<img width="865" height="546" alt="MAG.NET Downloads main window" src="https://github.com/user-attachments/assets/ec9fbcda-fc62-47a9-8f84-a620c4719f46" />
+<img width="860" height="525" alt="main-window" src="https://github.com/user-attachments/assets/168a2919-fd40-458b-902f-317b07fb3708" />
 
 <img width="424" height="419" alt="About window" src="https://github.com/user-attachments/assets/6e05d41b-94de-4071-b82f-d83a83f36469" />
 
